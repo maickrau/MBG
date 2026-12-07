@@ -1649,6 +1649,10 @@ void createEdgeNode(ResolvableUnitigGraph& resolvableGraph, phmap::flat_hash_map
 			{
 				rightClipBp -= availableIncrease;
 			}
+			else if (rightClipBp > 1)
+			{
+				rightClipBp = 1;
+			}
 			else
 			{
 				rightClipBp = 0;
